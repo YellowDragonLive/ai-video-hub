@@ -1,0 +1,64 @@
+:root {
+  --bg: #0f131a;
+  --panel: #171d27;
+  --panel-alt: #1e2633;
+  --line: #2d3849;
+  --txt: #eef2f8;
+  --muted: #9aa7bd;
+  --accent: #38bdf8;
+  --accent-bg: rgba(56, 189, 248, 0.14);
+  --ok: #34d399;
+  --warn: #fbbf24;
+  --err: #f87171;
+  --r-sm: 6px;
+  --r-md: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--txt);
+  font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: var(--panel-alt);
+  border-radius: var(--r-sm);
+  padding: 7px 13px;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: var(--accent);
+  color: #08121d;
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+input, select, textarea {
+  background: #10151e;
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  padding: 8px 10px;
+}

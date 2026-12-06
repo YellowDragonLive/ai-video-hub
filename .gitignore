@@ -1,0 +1,15 @@
+# Python & venv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node & Vite
+node_modules/
+frontend/dist/
+backend/static/
+
+# Local data & secrets
+.env
+data/
+*.log
